@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SENJA GRAND PRIX — trim your sail to the shifting dusk wind</title>
+<meta name="description" content="A sunset archipelago sail-kart racer: 3 tracks, 8 rivals, 5 items, cup upgrades. Every lap the wind turns, and the racing line turns with it.">
+<style>
+  html, body { margin: 0; padding: 0; background: #1b0f38; height: 100%; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Verdana, sans-serif; }
+  #senja-canvas {
+    width: min(100vw, calc(100vh * 1.6));
+    height: min(100vh, calc(100vw / 1.6));
+    display: block;
+    box-shadow: 0 0 60px rgba(255, 140, 60, 0.35);
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="senja-canvas" width="1280" height="800" aria-label="Senja Grand Prix sail-kart racing game"></canvas>
+<script type="module" src="src/main-race.js"></script>
+</body>
+</html>
